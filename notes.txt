@@ -1,0 +1,1 @@
+A commit records a saved version of changes in a Git repository.
